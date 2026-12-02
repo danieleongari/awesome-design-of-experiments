@@ -23,28 +23,28 @@ branch. Contributor counts include anonymous contributors reported by GitHub.
 Lines of code exclude blanks and comments.
 
 <!-- package-stats:start -->
-_Last refreshed: **2026-11-01**_
+_Last refreshed: **2026-12-02**_
 
 | Package | Stars | First Commit | Last Commit | Commits | Lines of code | Contributors |
 | --- | ---: | --- | --- | ---: | ---: | ---: |
-| [PyDOE](https://github.com/pydoe/pydoe) | 347 | 2013-08-27 | 2026-10-28 | 213 | 14,682 | 13 |
+| [PyDOE](https://github.com/pydoe/pydoe) | 351 | 2013-08-27 | 2026-11-27 | 231 | 32,903 | 14 |
 | [DOEPY](https://github.com/tirthajyoti/doepy) | 168 | 2019-07-21 | 2020-09-25 | 56 | 7,943 | 2 |
 | [dexpy](https://github.com/statease/dexpy) | 31 | 2016-09-17 | 2018-06-17 | 247 | 6,549 | 2 |
 | [diversipy](https://github.com/DavidWalz/diversipy) | 9 | 2020-02-19 | 2020-03-09 | 39 | 1,709 | 1 |
 | [Definitive Screening Design](https://github.com/danieleongari/definitive_screening_design) | 16 | 2022-05-10 | 2026-08-06 | 58 | 1,889 | 3 |
 | [pyLHD](https://github.com/toledo60/pyLHD) | 1 | 2021-08-12 | 2024-03-21 | 88 | 72,747 | 1 |
-| [BoFire](https://github.com/experimental-design/bofire) | 423 | 2022-10-06 | 2026-10-24 | 712 | 67,730 | 45 |
+| [BoFire](https://github.com/experimental-design/bofire) | 427 | 2022-10-06 | 2026-12-01 | 731 | 70,104 | 47 |
 | [OApackage](https://github.com/eendebakpt/oapackage) | 40 | 2015-01-29 | 2026-10-13 | 989 | 129,262 | 7 |
-| [PyOptEx](https://github.com/mborn1/pyoptex) | 24 | 2023-11-09 | 2026-10-28 | 351 | 24,648 | 6 |
-| [Pyomo.DoE](https://github.com/Pyomo/pyomo) | 2,557 | 2014-10-09 | 2026-10-31 | 31,612 | 433,689 | 206 |
-| [OpenTURNS](https://github.com/openturns/openturns) | 353 | 2015-08-14 | 2026-10-30 | 8,447 | 641,244 | 50 |
-| [SciPy QMC](https://github.com/scipy/scipy) | 15,173 | 2001-02-01 | 2026-11-01 | 38,527 | 691,407 | 2,020 |
-| [Pyro OED](https://github.com/pyro-ppl/pyro) | 9,072 | 2017-06-16 | 2026-10-03 | 2,523 | 100,414 | 163 |
-| [OpenMDAO DOE Driver](https://github.com/OpenMDAO/OpenMDAO) | 814 | 2016-09-20 | 2026-10-27 | 20,993 | 198,898 | 91 |
-| [IDAES PySMO Sampling](https://github.com/IDAES/idaes-pse) | 354 | 2018-12-11 | 2026-10-19 | 9,502 | 623,159 | 106 |
-| [SALib](https://github.com/SALib/SALib) | 1,025 | 2013-04-02 | 2026-10-30 | 2,138 | 67,546 | 65 |
-| [SMT](https://github.com/SMTorg/smt) | 927 | 2016-11-08 | 2026-10-27 | 1,682 | 137,093 | 45 |
-| [UQpy](https://github.com/SURGroup/UQpy) | 363 | 2017-12-01 | 2026-10-06 | 3,103 | 36,812 | 26 |
+| [PyOptEx](https://github.com/mborn1/pyoptex) | 24 | 2023-11-09 | 2026-11-26 | 367 | 26,693 | 6 |
+| [Pyomo.DoE](https://github.com/Pyomo/pyomo) | 2,572 | 2014-10-09 | 2026-11-23 | 31,942 | 449,819 | 213 |
+| [OpenTURNS](https://github.com/openturns/openturns) | 359 | 2015-08-14 | 2026-11-30 | 8,703 | 674,098 | 51 |
+| [SciPy QMC](https://github.com/scipy/scipy) | 15,275 | 2001-02-01 | 2026-12-01 | 38,716 | 701,201 | 2,046 |
+| [Pyro OED](https://github.com/pyro-ppl/pyro) | 9,083 | 2017-06-16 | 2026-10-03 | 2,523 | 100,414 | 163 |
+| [OpenMDAO DOE Driver](https://github.com/OpenMDAO/OpenMDAO) | 825 | 2016-09-20 | 2026-11-30 | 21,108 | 200,889 | 98 |
+| [IDAES PySMO Sampling](https://github.com/IDAES/idaes-pse) | 364 | 2018-12-11 | 2026-11-12 | 9,506 | 623,399 | 107 |
+| [SALib](https://github.com/SALib/SALib) | 1,033 | 2013-04-02 | 2026-11-30 | 2,171 | 68,347 | 66 |
+| [SMT](https://github.com/SMTorg/smt) | 929 | 2016-11-08 | 2026-11-29 | 1,696 | 146,922 | 47 |
+| [UQpy](https://github.com/SURGroup/UQpy) | 365 | 2017-12-01 | 2026-10-06 | 3,103 | 36,804 | 26 |
 | [DoEgen](https://github.com/sebhaan/DoEgen) | 104 | 2020-11-17 | 2025-04-24 | 80 | 4,386 | 4 |
 <!-- package-stats:end -->
 
