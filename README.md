@@ -39,6 +39,7 @@ _Last refreshed: **2026-12-02**_
 | [Pyomo.DoE](https://github.com/Pyomo/pyomo) | 2,572 | 2014-10-09 | 2026-11-23 | 31,942 | 449,819 | 213 |
 | [OpenTURNS](https://github.com/openturns/openturns) | 359 | 2015-08-14 | 2026-11-30 | 8,703 | 674,098 | 51 |
 | [SciPy QMC](https://github.com/scipy/scipy) | 15,275 | 2001-02-01 | 2026-12-01 | 38,716 | 701,201 | 2,046 |
+| [process-improve](https://github.com/kgdunn/process-improve) | 23 | 2019-09-08 | 2026-12-02 | 4,297 | 1,501,506 | 10 |
 | [Pyro OED](https://github.com/pyro-ppl/pyro) | 9,083 | 2017-06-16 | 2026-10-03 | 2,523 | 100,414 | 163 |
 | [OpenMDAO DOE Driver](https://github.com/OpenMDAO/OpenMDAO) | 825 | 2016-09-20 | 2026-11-30 | 21,108 | 200,889 | 98 |
 | [IDAES PySMO Sampling](https://github.com/IDAES/idaes-pse) | 364 | 2018-12-11 | 2026-11-12 | 9,506 | 623,399 | 107 |
