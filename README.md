@@ -53,6 +53,22 @@ _Last refreshed: **2026-12-02**_
 This section contains packages whose primary purpose, or a substantial standalone
 part of their public API, is the generation and analysis of experimental designs.
 
+### process-improve - [GitHub](https://github.com/kgdunn/process-improve), [Docs](https://kgdunn.github.io/process-improve/), [WebApp](https://factori.al/)
+
+Python toolkit for process improvement with end-to-end DOE support, from design
+generation through response analysis and optimization. It accompanies the free
+textbook [Process Improvement using Data](https://learnche.org/pid).
+
+- Generate factorial, screening, response-surface, optimal, mixture, and
+  space-filling designs: `generate_design()`
+- Augment existing designs: `augment_design()`
+- Analyze responses and optimize multiple responses:
+  `analyze_experiment()`, `optimize_responses()`
+
+Analysis of the design:
+
+- Evaluate or compare designs: `evaluate_design()`, `compare_designs()`
+
 ### PyDOE - [GitHub](https://github.com/pydoe/pydoe), [Docs](https://pydoe.github.io/pydoe/)
 
 An actively maintained collection of classical, optimal, space-filling, mixture,
