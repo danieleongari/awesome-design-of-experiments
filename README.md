@@ -23,30 +23,30 @@ branch. Contributor counts include anonymous contributors reported by GitHub.
 Lines of code exclude blanks and comments.
 
 <!-- package-stats:start -->
-_Last refreshed: **2026-12-02**_
+_Last refreshed: **2027-01-01**_
 
 | Package | Stars | First Commit | Last Commit | Commits | Lines of code | Contributors |
 | --- | ---: | --- | --- | ---: | ---: | ---: |
-| [PyDOE](https://github.com/pydoe/pydoe) | 351 | 2013-08-27 | 2026-11-27 | 231 | 32,903 | 14 |
+| [PyDOE](https://github.com/pydoe/pydoe) | 357 | 2013-08-27 | 2026-12-14 | 234 | 32,995 | 15 |
 | [DOEPY](https://github.com/tirthajyoti/doepy) | 168 | 2019-07-21 | 2020-09-25 | 56 | 7,943 | 2 |
-| [dexpy](https://github.com/statease/dexpy) | 31 | 2016-09-17 | 2018-06-17 | 247 | 6,549 | 2 |
+| [dexpy](https://github.com/statease/dexpy) | 32 | 2016-09-17 | 2018-06-17 | 247 | 6,549 | 2 |
 | [diversipy](https://github.com/DavidWalz/diversipy) | 9 | 2020-02-19 | 2020-03-09 | 39 | 1,709 | 1 |
 | [Definitive Screening Design](https://github.com/danieleongari/definitive_screening_design) | 16 | 2022-05-10 | 2026-08-06 | 58 | 1,889 | 3 |
 | [pyLHD](https://github.com/toledo60/pyLHD) | 1 | 2021-08-12 | 2024-03-21 | 88 | 72,747 | 1 |
-| [BoFire](https://github.com/experimental-design/bofire) | 427 | 2022-10-06 | 2026-12-01 | 731 | 70,104 | 47 |
+| [BoFire](https://github.com/experimental-design/bofire) | 437 | 2022-10-06 | 2026-12-28 | 746 | 70,536 | 49 |
 | [OApackage](https://github.com/eendebakpt/oapackage) | 40 | 2015-01-29 | 2026-10-13 | 989 | 129,262 | 7 |
-| [PyOptEx](https://github.com/mborn1/pyoptex) | 24 | 2023-11-09 | 2026-11-26 | 367 | 26,693 | 6 |
-| [Pyomo.DoE](https://github.com/Pyomo/pyomo) | 2,572 | 2014-10-09 | 2026-11-23 | 31,942 | 449,819 | 213 |
-| [OpenTURNS](https://github.com/openturns/openturns) | 359 | 2015-08-14 | 2026-11-30 | 8,703 | 674,098 | 51 |
-| [SciPy QMC](https://github.com/scipy/scipy) | 15,275 | 2001-02-01 | 2026-12-01 | 38,716 | 701,201 | 2,046 |
-| [process-improve](https://github.com/kgdunn/process-improve) | 23 | 2019-09-08 | 2026-12-02 | 4,297 | 1,501,506 | 10 |
-| [Pyro OED](https://github.com/pyro-ppl/pyro) | 9,083 | 2017-06-16 | 2026-10-03 | 2,523 | 100,414 | 163 |
-| [OpenMDAO DOE Driver](https://github.com/OpenMDAO/OpenMDAO) | 825 | 2016-09-20 | 2026-11-30 | 21,108 | 200,889 | 98 |
-| [IDAES PySMO Sampling](https://github.com/IDAES/idaes-pse) | 364 | 2018-12-11 | 2026-11-12 | 9,506 | 623,399 | 107 |
-| [SALib](https://github.com/SALib/SALib) | 1,033 | 2013-04-02 | 2026-11-30 | 2,171 | 68,347 | 66 |
-| [SMT](https://github.com/SMTorg/smt) | 929 | 2016-11-08 | 2026-11-29 | 1,696 | 146,922 | 47 |
-| [UQpy](https://github.com/SURGroup/UQpy) | 365 | 2017-12-01 | 2026-10-06 | 3,103 | 36,804 | 26 |
-| [DoEgen](https://github.com/sebhaan/DoEgen) | 104 | 2020-11-17 | 2025-04-24 | 80 | 4,386 | 4 |
+| [PyOptEx](https://github.com/mborn1/pyoptex) | 24 | 2023-11-09 | 2026-12-18 | 378 | 27,112 | 6 |
+| [Pyomo.DoE](https://github.com/Pyomo/pyomo) | 2,594 | 2014-10-09 | 2026-12-18 | 31,994 | 450,079 | 213 |
+| [OpenTURNS](https://github.com/openturns/openturns) | 368 | 2015-08-14 | 2026-12-30 | 8,833 | 685,074 | 52 |
+| [SciPy QMC](https://github.com/scipy/scipy) | 15,384 | 2001-02-01 | 2026-12-31 | 39,074 | 865,097 | 2,092 |
+| [process-improve](https://github.com/kgdunn/process-improve) | 26 | 2019-09-08 | 2026-12-31 | 5,777 | 1,636,303 | 10 |
+| [Pyro OED](https://github.com/pyro-ppl/pyro) | 9,083 | 2017-06-16 | 2026-12-30 | 2,553 | 100,722 | 179 |
+| [OpenMDAO DOE Driver](https://github.com/OpenMDAO/OpenMDAO) | 847 | 2016-09-20 | 2026-12-31 | 21,163 | 201,314 | 101 |
+| [IDAES PySMO Sampling](https://github.com/IDAES/idaes-pse) | 370 | 2018-12-11 | 2026-12-16 | 9,521 | 624,933 | 108 |
+| [SALib](https://github.com/SALib/SALib) | 1,042 | 2013-04-02 | 2026-12-28 | 2,191 | 68,686 | 73 |
+| [SMT](https://github.com/SMTorg/smt) | 935 | 2016-11-08 | 2026-12-18 | 1,699 | 147,759 | 47 |
+| [UQpy](https://github.com/SURGroup/UQpy) | 368 | 2017-12-01 | 2026-10-06 | 3,103 | 36,804 | 26 |
+| [DoEgen](https://github.com/sebhaan/DoEgen) | 105 | 2020-11-17 | 2025-04-24 | 80 | 4,386 | 4 |
 <!-- package-stats:end -->
 
 ## General-purpose and dedicated DOE packages
